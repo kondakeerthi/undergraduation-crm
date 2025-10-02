@@ -59,7 +59,7 @@ A comprehensive internal CRM dashboard for managing student interactions on the 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/undergraduation-crm.git
+git clone https://github.com/kondakeerthi/undergraduation-crm.git
 cd undergraduation-crm
 ```
 
